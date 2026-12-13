@@ -143,3 +143,8 @@ Where $R_{0}$ is the resistance of a substance at $0\degree C$ and $\theta$ the 
 $$
 R_{\theta}=R_{0}(1+\alpha \theta)
 $$
+To find $R$ when dimensions are given:
+$$
+R=\frac{\rho L}{A}
+$$
+
