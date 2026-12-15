@@ -159,6 +159,13 @@ A scalar integral accumulates a total quantity along a curve within a scalar fie
 $$
 \int_C f\,ds=\int_a^b f(\mathbf{r}(t))\,|\mathbf{r}'(t)|\,dt
 $$
+**Steps**
+- Parameterise $C$ as $r(t)=x(t)i+y(t)j+z(t)k$
+- Find the derivative of $r(t)$, differentiate component wise.
+- Find speed of $r(t)$ as $|r’(t)|$.
+- Replace $z,y,z$ in the scalar function with their parametric expressions as found in step 1.
+- Evaluate the definite integral.
+	$f(r(t))|r’(t)|$ The parametrised position vectors substituted into the scalar function multiplied by the speed.
 #### Vector Line Integral
 A vector integral accumulates a measure of how much every vector in a vector field points in the same direction of the curve being travelled along. 
 It evaluates the size of the component of each vector that points in the same direction as the curve.
