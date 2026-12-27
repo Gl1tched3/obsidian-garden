@@ -139,10 +139,11 @@ $$
 - Battery = -V
 - Resistor = +IR
 # Resistivity
-Where $R_{0}$ is the resistance of a substance at $0\degree C$ and $\theta$ the temperature in $\degree C$:
+Where $R_{0}$ is the resistance of a substance at any given temperature and $R_{\theta}$ is the resistance at the target temperature.
 $$
-R_{\theta}=R_{0}(1+\alpha \theta)
+R_{\theta}=R_{0}[1+\alpha(T-T_{0})]
 $$
+
 To find $R$ when dimensions are given:
 $$
 R=\frac{\rho L}{A}

@@ -173,3 +173,13 @@ It evaluates the size of the component of each vector that points in the same di
 - A weak vector pointing along the path of the curve contributes a small amount.
 - A vector perpendicular to the path contributes nothing.
 - A vector pointing against the direction of travel contributes a negative amount.
+### Surface Integrals
+A surface integral divides $S$ in small pieces, multiplies the field’s value on each patch by the patch’s size and adds them up. The size element has gone from a length of a curve to an area of a surface.
+#### Scalar Surface Integral
+This measures the total of a quantity spread over a surface. With a position vector with two parameters, there can be multiple values along an axis at once independent of one another, allowing for a surface to be created of effectively infinite points.
+**Steps:**
+- Parametrise the surface
+- Determine the tangent vectors $r_{u},r_{v}$ and their cross product $r_{u}\times e_{v}$
+- Substitute $x(u,v),y(u,v),z(u,v)$ into the scalar field
+- Integrate over $D$ as an ordinary double integral
+- 
