@@ -43,4 +43,18 @@ Where:
 - $z$ is a complex number
 - $r=|z|$, where $|z|=\sqrt{ a^2+b^2 }$
 ## Conversion
-### Cartesian Form 
+### Cartesian-Polar
+$$
+z=a+bi\\
+|r|=\sqrt{ a^2+b^2 }\\
+\tan \theta=\frac{b}{a},~~~\theta=\arctan \frac{b}{a}\\
+z=r\angle \theta \\
+$$
+### Polar-Cartesian
+$$
+z=r\angle \theta\\
+z=re^{i\theta}\\
+z=r(\cos \theta+i\sin \theta)\\
+z=r\cos \theta+ri\sin \theta\\
+a=r\cos \theta,~~~b=r\sin \theta
+$$

@@ -22,8 +22,8 @@ A heavier object will naturally need a greater amount of force to change its acc
 
 ## Law 3 - Action & Reaction
 For every action, there is an equal and opposite reaction, all forces are balanced, however the disparity is the object upon which they are acting upon, which allows for the transfer of momentum. When a hand throws a ball, there is recoil equivalent to the force with which the ball was thrown, when the ball collides with the particles in the air, both experience an equal force which slows the ball down and speed the particles up. 
-### Collision, [[Studies/Physics/Momentum\|Momentum]] & Impulse
-[[Studies/Physics/Momentum\|Momentum]] is a measure of how difficult it would be to stop an object while it is in motion.
+### Collision, [[Studies/Physics/Notes/Momentum\|Momentum]] & Impulse
+[[Studies/Physics/Notes/Momentum\|Momentum]] is a measure of how difficult it would be to stop an object while it is in motion.
 **Momentum Formula:**
 $$
 p=mv
